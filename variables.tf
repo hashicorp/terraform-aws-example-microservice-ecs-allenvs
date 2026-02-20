@@ -1,4 +1,4 @@
-# Copyright (c) HashiCorp, Inc.
+# Copyright IBM Corp. 2023
 
 variable "waypoint_project" {
   description = "Name of the waypoint project, to be used in all resource names."

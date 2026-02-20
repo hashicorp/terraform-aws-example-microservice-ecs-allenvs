@@ -1,4 +1,4 @@
-# Copyright (c) HashiCorp, Inc.
+# Copyright IBM Corp. 2023
 
 data "terraform_remote_state" "aws-example-network" {
   backend = "remote"
