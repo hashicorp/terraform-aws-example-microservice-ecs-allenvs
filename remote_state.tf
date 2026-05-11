@@ -1,4 +1,4 @@
-# Copyright IBM Corp. 2023
+# Copyright IBM Corp. 2023, 2026
 
 data "terraform_remote_state" "aws-example-network" {
   backend = "remote"
